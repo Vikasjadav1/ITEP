@@ -1,14 +1,21 @@
 # 31. Find the longest substring without repeating characters.
 # Example: "abcabcbb" → 3 ("abc")
 
-s="abcabcbb"
+s="abcabcbbabdf"
+length=0
 s=list(s)
-result={}
-index=1
-for i in range(len(s)-1):
-    if ord(s[i])==ord(s[i+1])-1:
-        result[index]=[]
+ans=[]
+
+for i in range(len(s)):
+    if s[i] not in ans:
+        ans.append(s[i])
     else:
-        result[index].append(s[i])
-    
-print(result)
+        while s[i] in ans:
+            ans.pop(0)
+
+        ans.append(s[i])
+
+    length=max(length,len(ans))
+
+
+print(length)
