@@ -2,9 +2,15 @@
 # Example: "abcd" and "cdab" → True
 
 s1="abcd"
-s2="cdab"
+s2="cbab"
 
-if len(s1)==len(s2) and s2 in (s1+s2):
-    print(True)
+
+for i in range(len(s1)):
+    char=s2[0]
+    if char==s1[i]:
+        s1=s1[i:]+s1[:i]
+        
+if s1==s2:
+    print("Same")
 else:
-    print(False)
+    print("not")
