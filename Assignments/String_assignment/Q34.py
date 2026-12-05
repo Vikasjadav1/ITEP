@@ -1,16 +1,15 @@
 # 34. Compress a string by counting consecutive repeated characters.
 # Example: "aaabbccccd" → "a3b2c4d1"
 
-s="aaabbccccd"
-result={}
-ans=""
-for char in s:
-    if char in result:
-        result[char]=result[char]+1
+s="aaabbccccfgfg"
+count=1
+result=""
+for i in range(len(s)-1):
+    if s[i]==s[i+1]:
+        count+=1
     else:
-        result[char]=1
-    
-for key in result.keys():
-    ans+=key
-    ans+=str(result[key])
-print(ans)
+        result+=s[i]*count
+        count=1
+
+result+=s[-1]*count
+print(result)
