@@ -1,0 +1,58 @@
+{
+    "students": [
+        {
+            "student_id": 101,
+            "student_name": "vikas",
+            "technical_skill": "good",
+            "soft_skill": "good"
+        },
+        {
+            "student_id": 102,
+            "student_name": "jayant",
+            "technical_skill": "average",
+            "soft_skill": "good"
+        },
+        {
+            "student_id": 103,
+            "student_name": "kp",
+            "technical_skill": "poor",
+            "soft_skill": "good"
+        },
+        {
+            "student_id": 104,
+            "student_name": "kartik",
+            "technical_skill": "poor",
+            "soft_skill": "poor"
+        },
+        {
+            "student_id": 105,
+            "student_name": "lakhan",
+            "technical_skill": "poor",
+            "soft_skill": "poor"
+        }
+    ],
+    "teams": [
+        {
+            "group_number": 1,
+            "members": [
+                101
+            ],
+            "team_leader": null
+        },
+        {
+            "group_number": 2,
+            "members": [
+                103,
+                104
+            ],
+            "team_leader": 104
+        },
+        {
+            "group_number": 3,
+            "members": [
+                105
+            ],
+            "team_leader": null
+        }
+    ]
+}
